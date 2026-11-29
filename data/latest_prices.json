@@ -1,56 +1,56 @@
 {
-  "last_updated": "29/11/2026 14:44",
+  "last_updated": "29/11/2026 23:29",
   "total_commodities": 16,
   "commodities": [
     {
       "category": "Energy",
       "name": "Gold",
-      "price": "3,654.49",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "3,694.20",
+      "percentage_change": "1.08%",
+      "absolute_change": "39.62",
       "unit": "USD per Troy Ounce",
-      "market_time": "11/28/2026",
-      "trend": "neutral"
+      "market_time": "06:25:00 PM",
+      "trend": "up"
     },
     {
       "category": "Energy",
       "name": "Palladium",
-      "price": "903.00",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "917.50",
+      "percentage_change": "1.83%",
+      "absolute_change": "16.50",
       "unit": "USD per Troy Ounce",
-      "market_time": "11/27/2026",
-      "trend": "neutral"
+      "market_time": "06:25:00 PM",
+      "trend": "up"
     },
     {
       "category": "Energy",
       "name": "Platinum",
-      "price": "1,331.00",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "1,353.50",
+      "percentage_change": "1.96%",
+      "absolute_change": "26.00",
       "unit": "USD per Troy Ounce",
-      "market_time": "11/27/2026",
-      "trend": "neutral"
+      "market_time": "06:25:00 PM",
+      "trend": "up"
     },
     {
       "category": "Energy",
       "name": "Silver",
-      "price": "43.86",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "44.48",
+      "percentage_change": "1.69%",
+      "absolute_change": "0.74",
       "unit": "USD per Troy Ounce",
-      "market_time": "11/27/2026",
-      "trend": "neutral"
+      "market_time": "06:25:00 PM",
+      "trend": "up"
     },
     {
       "category": "Industrial Metals",
       "name": "Natural Gas (Henry Hub)",
-      "price": "3.49",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "3.43",
+      "percentage_change": "-1.69%",
+      "absolute_change": "-0.06",
       "unit": "USD per MMBtu",
-      "market_time": "11/27/2026",
-      "trend": "neutral"
+      "market_time": "06:25:00 PM",
+      "trend": "down"
     },
     {
       "category": "Industrial Metals",
@@ -59,48 +59,48 @@
       "percentage_change": "%",
       "absolute_change": "",
       "unit": "USD per 100 Liter",
-      "market_time": "11/27/2026",
+      "market_time": "06:25:00 PM",
       "trend": "neutral"
     },
     {
       "category": "Industrial Metals",
       "name": "Coal",
-      "price": "133.75",
-      "percentage_change": "-0.22%",
-      "absolute_change": "-0.30",
+      "price": "142.85",
+      "percentage_change": "6.56%",
+      "absolute_change": "8.80",
       "unit": "per Ton",
-      "market_time": "11/27/2026",
-      "trend": "down"
+      "market_time": "05:50:00 PM",
+      "trend": "up"
     },
     {
       "category": "Industrial Metals",
       "name": "RBOB Gasoline",
       "price": "2.44",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "percentage_change": "-0.36%",
+      "absolute_change": "-0.01",
       "unit": "per Gallone",
-      "market_time": "11/27/2026",
-      "trend": "neutral"
+      "market_time": "06:14:00 PM",
+      "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Oil (Brent)",
-      "price": "95.44",
-      "percentage_change": "-1.17%",
-      "absolute_change": "-1.13",
+      "price": "95.09",
+      "percentage_change": "-1.53%",
+      "absolute_change": "-1.48",
       "unit": "USD per Barrel",
-      "market_time": "11/27/2026",
+      "market_time": "06:05:00 PM",
       "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Oil (WTI)",
-      "price": "83.08",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "83.34",
+      "percentage_change": "0.31%",
+      "absolute_change": "0.26",
       "unit": "USD per Barrel",
-      "market_time": "11/27/2026",
-      "trend": "neutral"
+      "market_time": "06:26:00 PM",
+      "trend": "up"
     },
     {
       "category": "Agriculture",
