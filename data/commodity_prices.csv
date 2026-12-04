@@ -28719,3 +28719,19 @@ timestamp,category,name,price,percentage_change,absolute_change,unit,market_time
 04/12/2026 09:22,Agriculture,Nickel,"15,624.00",-0.16%,-24.50,USD per Ton,12/3/2026,down
 04/12/2026 09:22,Agriculture,Zinc,"3,525.15",-5.00%,-185.70,USD per Ton,12/3/2026,down
 04/12/2026 09:22,Agriculture,Tin,"42,950.00",2.56%,"1,074.00",USD per Ton,12/3/2026,up
+04/12/2026 20:04,Energy,Gold,"3,783.74",1.31%,48.93,USD per Troy Ounce,02:58:00 PM,up
+04/12/2026 20:04,Energy,Palladium,981.50,1.82%,17.50,USD per Troy Ounce,02:57:00 PM,up
+04/12/2026 20:04,Energy,Platinum,"1,375.00",0.18%,2.50,USD per Troy Ounce,02:58:00 PM,up
+04/12/2026 20:04,Energy,Silver,46.29,0.26%,0.12,USD per Troy Ounce,02:59:00 PM,up
+04/12/2026 20:04,Industrial Metals,Natural Gas (Henry Hub),3.56,-2.65%,-0.10,USD per MMBtu,02:58:00 PM,down
+04/12/2026 20:04,Industrial Metals,Heating Oil,91.40,-3.62%,-3.43,USD per 100 Liter,02:58:00 PM,down
+04/12/2026 20:04,Industrial Metals,Coal,133.90,-3.15%,-4.35,per Ton,08:13:00 AM,down
+04/12/2026 20:04,Industrial Metals,RBOB Gasoline,2.46,-2.02%,-0.05,per Gallone,02:57:00 PM,down
+04/12/2026 20:04,Industrial Metals,Oil (Brent),91.67,-1.37%,-1.27,USD per Barrel,02:48:00 PM,down
+04/12/2026 20:04,Industrial Metals,Oil (WTI),83.17,-1.41%,-1.19,USD per Barrel,02:58:00 PM,down
+04/12/2026 20:04,Agriculture,Aluminium,"2,837.50",0.05%,1.35,USD per Ton,12/3/2026,up
+04/12/2026 20:04,Agriculture,Lead,"1,837.35",-1.00%,-18.50,USD per Ton,12/3/2026,down
+04/12/2026 20:04,Agriculture,Copper,"12,276.35",-0.16%,-20.00,USD per Ton,12/3/2026,down
+04/12/2026 20:04,Agriculture,Nickel,"15,624.00",-0.16%,-24.50,USD per Ton,12/3/2026,down
+04/12/2026 20:04,Agriculture,Zinc,"3,525.15",-5.00%,-185.70,USD per Ton,12/3/2026,down
+04/12/2026 20:04,Agriculture,Tin,"42,950.00",2.56%,"1,074.00",USD per Ton,12/3/2026,up
