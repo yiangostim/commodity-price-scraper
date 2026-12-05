@@ -1,55 +1,55 @@
 {
-  "last_updated": "04/12/2026 20:04",
+  "last_updated": "05/12/2026 05:11",
   "total_commodities": 16,
   "commodities": [
     {
       "category": "Energy",
       "name": "Gold",
-      "price": "3,783.74",
-      "percentage_change": "1.31%",
-      "absolute_change": "48.93",
+      "price": "3,790.45",
+      "percentage_change": "%",
+      "absolute_change": "",
       "unit": "USD per Troy Ounce",
-      "market_time": "02:58:00 PM",
-      "trend": "up"
+      "market_time": "12:07:00 AM",
+      "trend": "neutral"
     },
     {
       "category": "Energy",
       "name": "Palladium",
-      "price": "981.50",
-      "percentage_change": "1.82%",
-      "absolute_change": "17.50",
+      "price": "978.50",
+      "percentage_change": "%",
+      "absolute_change": "",
       "unit": "USD per Troy Ounce",
-      "market_time": "02:57:00 PM",
-      "trend": "up"
+      "market_time": "12/4/2026",
+      "trend": "neutral"
     },
     {
       "category": "Energy",
       "name": "Platinum",
-      "price": "1,375.00",
-      "percentage_change": "0.18%",
-      "absolute_change": "2.50",
+      "price": "1,381.00",
+      "percentage_change": "%",
+      "absolute_change": "",
       "unit": "USD per Troy Ounce",
-      "market_time": "02:58:00 PM",
-      "trend": "up"
+      "market_time": "12/4/2026",
+      "trend": "neutral"
     },
     {
       "category": "Energy",
       "name": "Silver",
-      "price": "46.29",
-      "percentage_change": "0.26%",
-      "absolute_change": "0.12",
+      "price": "46.24",
+      "percentage_change": "%",
+      "absolute_change": "",
       "unit": "USD per Troy Ounce",
-      "market_time": "02:59:00 PM",
-      "trend": "up"
+      "market_time": "12/4/2026",
+      "trend": "neutral"
     },
     {
       "category": "Industrial Metals",
       "name": "Natural Gas (Henry Hub)",
-      "price": "3.56",
-      "percentage_change": "-2.65%",
-      "absolute_change": "-0.10",
+      "price": "3.58",
+      "percentage_change": "-2.05%",
+      "absolute_change": "-0.08",
       "unit": "USD per MMBtu",
-      "market_time": "02:58:00 PM",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
@@ -59,108 +59,108 @@
       "percentage_change": "-3.62%",
       "absolute_change": "-3.43",
       "unit": "USD per 100 Liter",
-      "market_time": "02:58:00 PM",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Coal",
-      "price": "133.90",
-      "percentage_change": "-3.15%",
-      "absolute_change": "-4.35",
+      "price": "133.40",
+      "percentage_change": "-3.51%",
+      "absolute_change": "-4.85",
       "unit": "per Ton",
-      "market_time": "08:13:00 AM",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "RBOB Gasoline",
       "price": "2.46",
-      "percentage_change": "-2.02%",
+      "percentage_change": "-1.93%",
       "absolute_change": "-0.05",
       "unit": "per Gallone",
-      "market_time": "02:57:00 PM",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Oil (Brent)",
-      "price": "91.67",
-      "percentage_change": "-1.37%",
-      "absolute_change": "-1.27",
+      "price": "91.63",
+      "percentage_change": "-1.41%",
+      "absolute_change": "-1.31",
       "unit": "USD per Barrel",
-      "market_time": "02:48:00 PM",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Oil (WTI)",
-      "price": "83.17",
-      "percentage_change": "-1.41%",
-      "absolute_change": "-1.19",
+      "price": "83.15",
+      "percentage_change": "-1.43%",
+      "absolute_change": "-1.21",
       "unit": "USD per Barrel",
-      "market_time": "02:58:00 PM",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
       "category": "Agriculture",
       "name": "Aluminium",
-      "price": "2,837.50",
-      "percentage_change": "0.05%",
-      "absolute_change": "1.35",
+      "price": "2,849.00",
+      "percentage_change": "0.35%",
+      "absolute_change": "10.00",
       "unit": "USD per Ton",
-      "market_time": "12/3/2026",
+      "market_time": "12/4/2026",
       "trend": "up"
     },
     {
       "category": "Agriculture",
       "name": "Lead",
-      "price": "1,837.35",
-      "percentage_change": "-1.00%",
-      "absolute_change": "-18.50",
+      "price": "1,860.00",
+      "percentage_change": "1.22%",
+      "absolute_change": "22.50",
       "unit": "USD per Ton",
-      "market_time": "12/3/2026",
-      "trend": "down"
+      "market_time": "12/4/2026",
+      "trend": "up"
     },
     {
       "category": "Agriculture",
       "name": "Copper",
-      "price": "12,276.35",
-      "percentage_change": "-0.16%",
-      "absolute_change": "-20.00",
+      "price": "12,106.50",
+      "percentage_change": "-1.38%",
+      "absolute_change": "-170.00",
       "unit": "USD per Ton",
-      "market_time": "12/3/2026",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
       "category": "Agriculture",
       "name": "Nickel",
-      "price": "15,624.00",
-      "percentage_change": "-0.16%",
-      "absolute_change": "-24.50",
+      "price": "15,430.00",
+      "percentage_change": "-1.25%",
+      "absolute_change": "-195.00",
       "unit": "USD per Ton",
-      "market_time": "12/3/2026",
+      "market_time": "12/4/2026",
       "trend": "down"
     },
     {
       "category": "Agriculture",
       "name": "Zinc",
-      "price": "3,525.15",
-      "percentage_change": "-5.00%",
-      "absolute_change": "-185.70",
+      "price": "3,538.50",
+      "percentage_change": "0.37%",
+      "absolute_change": "13.00",
       "unit": "USD per Ton",
-      "market_time": "12/3/2026",
-      "trend": "down"
+      "market_time": "12/4/2026",
+      "trend": "up"
     },
     {
       "category": "Agriculture",
       "name": "Tin",
-      "price": "42,950.00",
-      "percentage_change": "2.56%",
-      "absolute_change": "1,074.00",
+      "price": "41,700.00",
+      "percentage_change": "-3.02%",
+      "absolute_change": "-1,300.00",
       "unit": "USD per Ton",
-      "market_time": "12/3/2026",
-      "trend": "up"
+      "market_time": "12/4/2026",
+      "trend": "down"
     }
   ]
 }
