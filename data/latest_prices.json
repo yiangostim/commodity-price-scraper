@@ -1,5 +1,5 @@
 {
-  "last_updated": "06/12/2026 04:51",
+  "last_updated": "06/12/2026 14:52",
   "total_commodities": 16,
   "commodities": [
     {
@@ -9,7 +9,7 @@
       "percentage_change": "%",
       "absolute_change": "",
       "unit": "USD per Troy Ounce",
-      "market_time": "07:30:00 AM",
+      "market_time": "12/5/2026",
       "trend": "neutral"
     },
     {
@@ -55,11 +55,11 @@
     {
       "category": "Industrial Metals",
       "name": "Heating Oil",
-      "price": "91.40",
-      "percentage_change": "-3.62%",
-      "absolute_change": "-3.43",
+      "price": "91.14",
+      "percentage_change": "-3.90%",
+      "absolute_change": "-3.70",
       "unit": "USD per 100 Liter",
-      "market_time": "12/4/2026",
+      "market_time": "09:40:00 AM",
       "trend": "down"
     },
     {
@@ -76,11 +76,11 @@
       "category": "Industrial Metals",
       "name": "RBOB Gasoline",
       "price": "2.46",
-      "percentage_change": "-1.93%",
-      "absolute_change": "-0.05",
+      "percentage_change": "%",
+      "absolute_change": "",
       "unit": "per Gallone",
       "market_time": "12/4/2026",
-      "trend": "down"
+      "trend": "neutral"
     },
     {
       "category": "Industrial Metals",
