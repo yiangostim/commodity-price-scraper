@@ -1,105 +1,105 @@
 {
-  "last_updated": "06/12/2026 14:52",
+  "last_updated": "06/12/2026 23:44",
   "total_commodities": 16,
   "commodities": [
     {
       "category": "Energy",
       "name": "Gold",
-      "price": "3,790.45",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "3,807.85",
+      "percentage_change": "0.46%",
+      "absolute_change": "17.40",
       "unit": "USD per Troy Ounce",
-      "market_time": "12/5/2026",
-      "trend": "neutral"
+      "market_time": "06:40:00 PM",
+      "trend": "up"
     },
     {
       "category": "Energy",
       "name": "Palladium",
-      "price": "978.50",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "986.50",
+      "percentage_change": "0.82%",
+      "absolute_change": "8.00",
       "unit": "USD per Troy Ounce",
-      "market_time": "12/4/2026",
-      "trend": "neutral"
+      "market_time": "06:40:00 PM",
+      "trend": "up"
     },
     {
       "category": "Energy",
       "name": "Platinum",
-      "price": "1,381.00",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "1,388.00",
+      "percentage_change": "0.51%",
+      "absolute_change": "7.00",
       "unit": "USD per Troy Ounce",
-      "market_time": "12/4/2026",
-      "trend": "neutral"
+      "market_time": "06:40:00 PM",
+      "trend": "up"
     },
     {
       "category": "Energy",
       "name": "Silver",
-      "price": "46.24",
-      "percentage_change": "%",
-      "absolute_change": "",
+      "price": "46.79",
+      "percentage_change": "1.19%",
+      "absolute_change": "0.55",
       "unit": "USD per Troy Ounce",
-      "market_time": "12/4/2026",
-      "trend": "neutral"
+      "market_time": "06:40:00 PM",
+      "trend": "up"
     },
     {
       "category": "Industrial Metals",
       "name": "Natural Gas (Henry Hub)",
-      "price": "3.58",
-      "percentage_change": "-2.05%",
+      "price": "3.51",
+      "percentage_change": "-2.18%",
       "absolute_change": "-0.08",
       "unit": "USD per MMBtu",
-      "market_time": "12/4/2026",
+      "market_time": "06:40:00 PM",
       "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Heating Oil",
-      "price": "91.14",
-      "percentage_change": "-3.90%",
-      "absolute_change": "-3.70",
+      "price": "91.40",
+      "percentage_change": "0.00%",
+      "absolute_change": "",
       "unit": "USD per 100 Liter",
-      "market_time": "09:40:00 AM",
-      "trend": "down"
+      "market_time": "06:37:00 PM",
+      "trend": "neutral"
     },
     {
       "category": "Industrial Metals",
       "name": "Coal",
-      "price": "133.40",
-      "percentage_change": "-3.51%",
-      "absolute_change": "-4.85",
+      "price": "142.80",
+      "percentage_change": "3.29%",
+      "absolute_change": "4.55",
       "unit": "per Ton",
-      "market_time": "12/4/2026",
-      "trend": "down"
+      "market_time": "05:50:00 PM",
+      "trend": "up"
     },
     {
       "category": "Industrial Metals",
       "name": "RBOB Gasoline",
       "price": "2.46",
-      "percentage_change": "%",
+      "percentage_change": "-0.07%",
       "absolute_change": "",
       "unit": "per Gallone",
-      "market_time": "12/4/2026",
-      "trend": "neutral"
+      "market_time": "06:40:00 PM",
+      "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Oil (Brent)",
-      "price": "91.63",
-      "percentage_change": "-1.41%",
-      "absolute_change": "-1.31",
+      "price": "91.43",
+      "percentage_change": "-1.62%",
+      "absolute_change": "-1.51",
       "unit": "USD per Barrel",
-      "market_time": "12/4/2026",
+      "market_time": "06:30:00 PM",
       "trend": "down"
     },
     {
       "category": "Industrial Metals",
       "name": "Oil (WTI)",
-      "price": "83.15",
-      "percentage_change": "-1.43%",
-      "absolute_change": "-1.21",
+      "price": "82.99",
+      "percentage_change": "-0.19%",
+      "absolute_change": "-0.16",
       "unit": "USD per Barrel",
-      "market_time": "12/4/2026",
+      "market_time": "06:40:00 PM",
       "trend": "down"
     },
     {
